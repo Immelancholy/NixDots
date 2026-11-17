@@ -287,6 +287,7 @@
       match = {
         class = "^(org.gnome.Loupe)$",
       },
+      opacity = "1.0 override 0.9 override",
       float = true,
     })
     hl.window_rule({
