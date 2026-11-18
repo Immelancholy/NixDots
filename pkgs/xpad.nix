@@ -17,21 +17,16 @@ stdenv.mkDerivation rec {
 
   nativeBuildInputs = kernel.moduleBuildDependencies;
 
-  buildPhase = ''
-    runHook preBuild
+  makeFlags = kernel.makeFlags ++ [
+    "-C"
+    "${kernel.dev}/lib/modules/${kernel.modDirVersion}/build"
+    "CC=clang"
+    ''M="$PWD"''
+  ];
 
-    make -C "${kernel.dev}/lib/modules/${kernel.modDirVersion}/build" CC=clang M="$PWD" modules
-
-    runHook postBuild
-  '';
-
-  installPhase = ''
-    runHook preInstall
-
-    make -C "${kernel.dev}/lib/modules/${kernel.modDirVersion}/build" CC=clang M="$PWD" INSTALL_MOD_PATH="$out" modules_install
-
-    runHook postInstall
-  '';
+  buildFlags = [ "modules" ];
+  installFlags = [ "INSTALL_MOD_PATH=${placeholder "out"}" ];
+  installTargets = [ "modules_install" ];
 
   meta = with lib; {
     description = "xpad kernel module";
