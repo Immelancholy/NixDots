@@ -4,12 +4,12 @@
   ...
 }:
 let
-  steam_pkg = pkgs.millennium-steam.override {
+  steam_pkg = pkgs.steam.override {
     extraEnv = {
       OBS_VKCAPTURE = true;
       MANGOHUD = true;
-      DXVK_HUD = "compiler";
       LD_PRELOAD = "${pkgs.gamemode.lib}/lib/libgamemode.so";
+
     };
   };
 in

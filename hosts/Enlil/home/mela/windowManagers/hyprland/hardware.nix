@@ -28,8 +28,6 @@
       vrr = 1,
       bitdepth = 10,
       cm = "srgb",
-      supports_wide_color = 1,
-      supports_hdr = 1,
       sdr_min_luminance = 0.005,
       sdr_max_luminance = 300,
       min_luminance = 0,

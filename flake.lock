@@ -1385,10 +1385,10 @@
         "zsh-256color": "zsh-256color"
       },
       "locked": {
-        "lastModified": 1795008424,
-        "narHash": "sha256-ZN6y0qpnF8uuyRqjYdmfXMxtOUVxacVG5qPrKKeZBqs=",
-        "rev": "a79e53e40abeb0894a5d8b2598d564a49a24036e",
-        "revCount": 4511,
+        "lastModified": 1795205909,
+        "narHash": "sha256-enwFaUZvhGnInh64gyfZneidLcTorlDBjvqx8KHP1YQ=",
+        "rev": "96edec112e8b961ac9b3be3a8f2f5c438065973a",
+        "revCount": 4512,
         "type": "git",
         "url": "file:/home/mela/Documents/Projects/Nix-Relic"
       },
@@ -2116,10 +2116,10 @@
         "wrappers": "wrappers"
       },
       "locked": {
-        "lastModified": 1795201429,
-        "narHash": "sha256-N9hPhT5pnCVCpBLXBIfpk6OfuJa4vsTpVD6NUUDj/hQ=",
-        "rev": "02ac53642b2a47b2995e2bea0de0d4ebe5a2463b",
-        "revCount": 141,
+        "lastModified": 1795205892,
+        "narHash": "sha256-w1/wLNjCFh1iEGQL2Bni8mFUR6S+5jBwd583e4LSW34=",
+        "rev": "08c485f1d7f94736cb16ad95d02d595568e1a46f",
+        "revCount": 142,
         "type": "git",
         "url": "file:/home/mela/Documents/Projects/RheaynaVim"
       },

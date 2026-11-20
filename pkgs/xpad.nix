@@ -3,8 +3,9 @@
   stdenv,
   fetchFromGitHub,
   kernel,
+  kernelModuleMakeFlags,
 }:
-stdenv.mkDerivation rec {
+stdenv.mkDerivation {
   pname = "paroj-xpad";
   version = "0.4";
 
@@ -15,13 +16,17 @@ stdenv.mkDerivation rec {
     hash = "sha256-oIw5Fmtoj3q8PFNlg6ABzT0Luk8lYKxnc4Tg3vnQICA=";
   };
 
+  setSourceRoot = ''
+    export sourceRoot=$(pwd)/source
+  '';
+
   nativeBuildInputs = kernel.moduleBuildDependencies;
 
-  makeFlags = kernel.makeFlags ++ [
+  makeFlags = kernelModuleMakeFlags ++ [
     "-C"
     "${kernel.dev}/lib/modules/${kernel.modDirVersion}/build"
     "CC=clang"
-    ''M="$PWD"''
+    "M=$(sourceRoot)"
   ];
 
   buildFlags = [ "modules" ];
