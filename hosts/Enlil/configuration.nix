@@ -8,9 +8,6 @@ let
   disable = lib.mkForce false;
 in
 {
-  imports = [
-    inputs.nixos-hardware.nixosModules.lenovo-legion-t526amr5
-  ];
   nix-relic = {
     flakePath = "/home/mela/.nix/nixos-config";
     updateScript.enableToken = true;
@@ -59,6 +56,8 @@ in
     earlySetup = true;
     keyMap = "uk";
   };
+
+  services.fstrim.enable = lib.mkDefault true;
 
   security.pam.loginLimits = [
     {

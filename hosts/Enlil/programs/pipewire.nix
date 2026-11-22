@@ -11,18 +11,18 @@
             192000
           ];
           "default.clock.min-quantum" = 64;
-          "default.clock.max-quantum" = 256;
-          "default.clock.quantum-limit" = 512;
+          "default.clock.max-quantum" = 64;
+          "default.clock.quantum-limit" = 128;
           "default.clock.quantum-floor" = 64;
         };
       };
       jack."92-low-latency" = {
         "jack.properties" = {
           "rt.prio" = 99;
-          "node.latency" = "512/192000";
+          "node.latency" = "128/192000";
           "node.rate" = "1/192000";
-          "node.quantum" = "512/192000";
-          "node.force-quantum" = 512;
+          "node.quantum" = "128/192000";
+          "node.force-quantum" = 128;
         };
       };
     };

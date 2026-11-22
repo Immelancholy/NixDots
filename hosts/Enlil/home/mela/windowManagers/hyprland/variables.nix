@@ -37,7 +37,7 @@ in
     Browser = "uwsm-app -- zen-beta.desktop"
     Discord = "uwsm-app -- vesktop.desktop"
     Editor = Term .. " nvim"
-    Files = Term .. " yazi"
+    Files = "uwsm-app -- nemo.desktop"
     Menu =
       'rofi -show drun -run-command "uwsm-app -- {cmd}" run filebrowser power-menu -modi drun,run,filebrowser,power-menu:rofi-power-menu'
     Mod = "SUPER"

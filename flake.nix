@@ -31,6 +31,7 @@
     agenix.url = "github:ryantm/agenix";
     millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
     reaper-flake.url = "github:9Prestidigitator/reaper-flake";
+    musnix.url = "github:musnix/musnix";
     helium = {
       url = "github:AlvaroParker/helium-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -64,6 +65,10 @@
     };
     toofan = {
       url = "github:vyrx-dev/toofan";
+      flake = false;
+    };
+    cachyosPatchesSrc = {
+      url = "github:CachyOS/kernel-patches";
       flake = false;
     };
   };
@@ -114,6 +119,7 @@
             nix-relic.nixosModules.default
             disko.nixosModules.default
             agenix.nixosModules.default
+            inputs.musnix.nixosModules.default
             (
               {
                 config,
