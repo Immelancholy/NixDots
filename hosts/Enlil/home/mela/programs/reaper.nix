@@ -18,6 +18,16 @@
   ];
   programs.reaper = {
     enable = true;
+    theme = {
+      packages = [
+        inputs.reaper-flake.packages.${pkgs.system}.reapertips-theme
+        inputs.reaper-flake.packages.${pkgs.system}.smooth6-theme
+        inputs.reaper-flake.packages.${pkgs.system}.part-theme
+        inputs.reaper-flake.packages.${pkgs.system}.reark-theme
+        inputs.reaper-flake.packages.${pkgs.system}.imperial-theme
+        inputs.reaper-flake.packages.${pkgs.system}.reaclassical-theme
+      ];
+    };
     extensions = {
       reapack = {
         enable = true;

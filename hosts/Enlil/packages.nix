@@ -14,6 +14,7 @@
     nix-prefetch
     heroic
     # blender
+    gparted-full
     inputs.agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 }

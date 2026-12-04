@@ -112,6 +112,11 @@ in
   };
 
   networking = {
+    networkmanager = {
+      dhcp = "dhcpcd";
+    };
+    dhcpcd.enable = true;
+    useDHCP = lib.mkForce true;
     nameservers = [
       "100.100.100.100"
       "192.242.2.2"
@@ -122,5 +127,6 @@ in
       allowedTCPPorts = [ 1234 ];
     };
   };
+  systemd.services.dhcpcd.enable = false;
 
 }

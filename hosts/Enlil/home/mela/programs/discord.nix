@@ -22,7 +22,7 @@
   };
   programs.vesktop = {
     enable = true;
-    package = pkgs.stable.vesktop;
+    package = pkgs.vesktop;
     settings = {
       discordBranch = "stable";
       minimizeToTray = true;

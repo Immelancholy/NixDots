@@ -8,8 +8,12 @@
 {
   boot.secureBoot.enable = true;
   boot.kernelPackages = lib.mkForce pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto-x86_64-v3;
-  boot.blacklistedKernelModules = [ "cpufreq_powersave" ];
-  boot.kernelModules = [ "cpufreq_performance" ];
+  boot.blacklistedKernelModules = [
+    "cpufreq_powersave"
+  ];
+  boot.kernelModules = [
+    "cpufreq_performance"
+  ];
   boot.kernelParams = [
     "amd_pstate=active"
   ];
