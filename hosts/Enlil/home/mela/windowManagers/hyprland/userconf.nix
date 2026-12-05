@@ -95,11 +95,6 @@
       default = true,
     })
     hl.workspace_rule({
-      workspace = "name:Game",
-      monitor = "DP-1",
-      persistent = true,
-    })
-    hl.workspace_rule({
       workspace = "name:QpwGraph",
       monitor = "DP-1",
       persistent = true,

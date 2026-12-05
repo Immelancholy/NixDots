@@ -1419,10 +1419,10 @@
         "zsh-256color": "zsh-256color"
       },
       "locked": {
-        "lastModified": 1796501014,
-        "narHash": "sha256-04W+Q/Cf1u4ku6qgqfPhQf5f1AFwrPcAyGtA3zIkSUg=",
-        "rev": "8236acc8c37315d19bc7dd3269714d8938a7fed3",
-        "revCount": 4515,
+        "lastModified": 1796502572,
+        "narHash": "sha256-rWciwFYbBwMQX4/vED5A+WqTr4vonzglGtj6IKwXSyk=",
+        "rev": "e99c22f59b6cc246f5f714b15a5a763815d6ed4e",
+        "revCount": 4516,
         "type": "git",
         "url": "file:/home/mela/Documents/Projects/Nix-Relic"
       },

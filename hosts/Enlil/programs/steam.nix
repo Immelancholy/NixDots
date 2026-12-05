@@ -9,7 +9,6 @@ let
       OBS_VKCAPTURE = true;
       MANGOHUD = true;
       LD_PRELOAD = "${pkgs.gamemode.lib}/lib/libgamemode.so";
-
     };
   };
 in

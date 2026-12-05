@@ -17,7 +17,7 @@
         follow_mouse = 1,
         numlock_by_default = true,
         accel_profile = "flat",
-        sensitivity = -0.9375,
+        sensitivity = -0.75,
       },
       misc = {
         key_press_enables_dpms = true,

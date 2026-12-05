@@ -48,21 +48,21 @@
       match = {
         class = "^(steam_app_.*)$",
       },
-      workspace = "name:Game",
+      workspace = "special:Game",
       fullscreen = true,
     })
     hl.window_rule({
       match = {
         xdg_tag = "^(proton-game)$",
       },
-      workspace = "name:Game",
+      workspace = "special:Game",
       fullscreen = true,
     })
     hl.window_rule({
       match = {
         content = "game",
       },
-      workspace = "name:Game",
+      workspace = "special:Game",
       fullscreen = true,
     })
     hl.window_rule({

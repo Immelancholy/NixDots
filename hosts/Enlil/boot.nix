@@ -40,22 +40,22 @@
   boot.kernel.sysctl = {
     "vm.max_map_count" = 2147483642;
   };
-  specialisation."Music" = {
-    inheritParentConfig = true;
-    configuration = {
-      boot.kernelPatches = [
-        {
-          name = "rt-patches";
-          patch = "${inputs.cachyosPatchesSrc}/7.3/misc/0001-rt-i915.patch";
-          structuredExtraConfig = with lib.kernel; {
-            PREEMPT_RT = yes;
-          };
-        }
-      ];
-      musnix = {
-        enable = true;
-        rtcqs.enable = true;
-      };
-    };
-  };
+  # specialisation."Music" = {
+  #   inheritParentConfig = true;
+  #   configuration = {
+  #     boot.kernelPatches = [
+  #       {
+  #         name = "rt-patches";
+  #         patch = "${inputs.cachyosPatchesSrc}/7.3/misc/0001-rt-i915.patch";
+  #         structuredExtraConfig = with lib.kernel; {
+  #           PREEMPT_RT = yes;
+  #         };
+  #       }
+  #     ];
+  #     musnix = {
+  #       enable = true;
+  #       rtcqs.enable = true;
+  #     };
+  #   };
+  # };
 }

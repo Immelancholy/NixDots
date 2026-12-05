@@ -56,19 +56,19 @@ in
       end)
 
       hl.bind(Moda .. " + S", hl.dsp.focus({ workspace = "name:Start" }))
-      hl.bind(Moda .. " + G", hl.dsp.focus({ workspace = "name:Game" }))
       hl.bind(Moda .. " + D", hl.dsp.focus({ workspace = "name:Discord" }))
       hl.bind(Moda .. " + Q", hl.dsp.focus({ workspace = "name:QpwGraph" }))
-      hl.bind(Mods .. " + G", hl.dsp.window.move({ workspace = "name:Game" }))
       hl.bind(Mods .. " + D", hl.dsp.window.move({ workspace = "name:Discord" }))
       hl.bind(Mods .. " + Q", hl.dsp.window.move({ workspace = "name:QpwGraph" }))
 
       hl.bind(Moda .. " + V", hl.dsp.workspace.toggle_special("Video"))
       hl.bind(Moda .. " + W", hl.dsp.workspace.toggle_special("Win"))
       hl.bind(Moda .. " + M", hl.dsp.workspace.toggle_special("Magic"))
+      hl.bind(Moda .. " + G", hl.dsp.workspace.toggle_special("Game"))
       hl.bind(Mods .. " + V", hl.dsp.window.move({ workspace = "special:Video" }))
       hl.bind(Mods .. " + W", hl.dsp.window.move({ workspace = "special:Win" }))
       hl.bind(Mods .. " + M", hl.dsp.window.move({ workspace = "special:Magic" }))
+      hl.bind(Mods .. " + G", hl.dsp.window.move({ workspace = "special:Game" }))
 
       hl.bind(
         Mod .. " + U",
