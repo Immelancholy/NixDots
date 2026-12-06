@@ -16,8 +16,7 @@
         kb_options = "compose:rwin",
         follow_mouse = 1,
         numlock_by_default = true,
-        accel_profile = "flat",
-        sensitivity = -0.75,
+        force_no_accel = true,
       },
       misc = {
         key_press_enables_dpms = true,

@@ -29,9 +29,12 @@
 
     #Added-flakes
     agenix.url = "github:ryantm/agenix";
-    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
     reaper-flake.url = "github:9Prestidigitator/reaper-flake";
     musnix.url = "github:musnix/musnix";
+    yeetmouse = {
+      url = "github:AndyFilter/YeetMouse?dir=nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     helium = {
       url = "github:AlvaroParker/helium-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -120,6 +123,7 @@
             disko.nixosModules.default
             agenix.nixosModules.default
             inputs.musnix.nixosModules.default
+            inputs.yeetmouse.nixosModules.default
             (
               {
                 config,
