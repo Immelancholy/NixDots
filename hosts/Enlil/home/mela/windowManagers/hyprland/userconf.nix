@@ -76,6 +76,12 @@
       fullscreen = true,
     })
     hl.window_rule({
+      match = {
+        class = "^(com.escapemotions.com)$",
+      },
+      workspace = "name:Art",
+    })
+    hl.window_rule({
       name = "tsui-top-bar",
       match = { title = "^(tsui-top-bar)$" },
       float = true,

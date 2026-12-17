@@ -5,6 +5,7 @@
 }:
 {
   environment.systemPackages = with pkgs; [
+    rebelle
     anifetch
     autoeq-fiio
     picard

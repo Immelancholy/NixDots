@@ -7,5 +7,6 @@ pkgs: {
   toggle-tsui = pkgs.callPackage ./toggle-tsui.nix { inherit self; };
   bibata-hyprcursor = pkgs.callPackage ./bibata-hyprcursor { };
   toofan = pkgs.callPackage ./toofan.nix { inherit self; };
+  rebelle = pkgs.callPackage ./rebelle.nix { inherit self; };
   cpuprofile = pkgs.callPackage ./cpuprofile.nix { };
 }

@@ -2223,6 +2223,22 @@
         "type": "github"
       }
     },
+    "rebelle": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797540423,
+        "narHash": "sha256-sDvE5RLg34YCdUa/IPmUWdboWcMuAlpdKtxBeR8c7Tw=",
+        "ref": "refs/heads/main",
+        "rev": "592aa4ff4deff32e5ddb3d4b99b09703a81574b4",
+        "revCount": 1,
+        "type": "git",
+        "url": "file:/home/mela/Rebelle"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:/home/mela/Rebelle"
+      }
+    },
     "rheayna-vim": {
       "inputs": {
         "git-hooks": "git-hooks_6",
@@ -2272,6 +2288,7 @@
         "nixpkgs": "nixpkgs_15",
         "pipemixer": "pipemixer",
         "reaper-flake": "reaper-flake",
+        "rebelle": "rebelle",
         "rheayna-vim": "rheayna-vim",
         "toofan": "toofan",
         "tsui": "tsui",

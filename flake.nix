@@ -74,6 +74,10 @@
       url = "github:CachyOS/kernel-patches";
       flake = false;
     };
+    rebelle = {
+      url = "git+file:/home/mela/Rebelle";
+      flake = false;
+    };
   };
 
   outputs =
