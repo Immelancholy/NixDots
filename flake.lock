@@ -2226,11 +2226,10 @@
     "rebelle": {
       "flake": false,
       "locked": {
-        "lastModified": 1797540423,
-        "narHash": "sha256-sDvE5RLg34YCdUa/IPmUWdboWcMuAlpdKtxBeR8c7Tw=",
-        "ref": "refs/heads/main",
-        "rev": "592aa4ff4deff32e5ddb3d4b99b09703a81574b4",
-        "revCount": 1,
+        "lastModified": 1797967160,
+        "narHash": "sha256-ogRDZ+7kiSN16fhKkCeW0OFN9TAPA+ZJb2MAoy+3sKc=",
+        "rev": "f8807b79659965756b8fc6bb66bd1c7a7e674c09",
+        "revCount": 2,
         "type": "git",
         "url": "file:/home/mela/Rebelle"
       },
