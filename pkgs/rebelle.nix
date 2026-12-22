@@ -4,7 +4,7 @@
 }:
 appimageTools.wrapType2 (finalAttrs: {
   pname = "rebelle";
-  version = "8.5.0";
+  version = "8.5.1";
   src = "${self.inputs.rebelle}/Rebelle_v${finalAttrs.version}_Linux.AppImage";
 
   extraInstallCommands = ''

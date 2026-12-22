@@ -17,5 +17,6 @@
     # blender
     gparted-full
     inputs.agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
+    tahoma2d
   ];
 }

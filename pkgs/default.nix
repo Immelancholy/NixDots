@@ -9,4 +9,5 @@ pkgs: {
   toofan = pkgs.callPackage ./toofan.nix { inherit self; };
   rebelle = pkgs.callPackage ./rebelle.nix { inherit self; };
   cpuprofile = pkgs.callPackage ./cpuprofile.nix { };
+  tahoma2d = pkgs.callPackage ./tahoma2d.nix { };
 }

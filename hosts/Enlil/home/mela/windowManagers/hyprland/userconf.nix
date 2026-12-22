@@ -82,6 +82,12 @@
       workspace = "name:Art",
     })
     hl.window_rule({
+      match = {
+        class = "^(Tahoma2D)$",
+      },
+      workspace = "name:Art",
+    })
+    hl.window_rule({
       name = "tsui-top-bar",
       match = { title = "^(tsui-top-bar)$" },
       float = true,
