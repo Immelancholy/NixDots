@@ -12,7 +12,7 @@
     end)
 
     function WorkspaceOneExecs()
-      hl.dispatch(hl.dsp.exec_cmd("uwsm-app -- kitty --title relic-cava relic-cava"))
+      hl.dispatch(hl.dsp.exec_cmd("uwsm-app -- kitty --title relic-sawari relic-sawari"))
       hl.dispatch(hl.dsp.exec_cmd("uwsm-app -- kitty --title relic-btop relic-btop"))
       hl.dispatch(hl.dsp.exec_cmd("uwsm-app -- kitty --title relic-neo relic-neo"))
       hl.dispatch(
@@ -33,7 +33,7 @@
       hl.dispatch(hl.dsp.window.kill({ window = "title:^(relic-neo)$" }))
       hl.dispatch(hl.dsp.window.kill({ window = "title:^(relic-fastfetch)$" }))
       hl.dispatch(hl.dsp.window.kill({ window = "title:^(relic-btop)$" }))
-      hl.dispatch(hl.dsp.window.kill({ window = "title:^(relic-cava)$" }))
+      hl.dispatch(hl.dsp.exec_cmd("pkill relic-sawari"))
     end
 
     function Universal_User_Binds()

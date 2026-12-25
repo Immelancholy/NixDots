@@ -52,6 +52,10 @@
       url = "github:neuralink/tsui";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    sawari-vis = {
+      url = "github:Immelancholy/sawari-vis";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     #Non-flakes
     momoisay = {
@@ -193,6 +197,7 @@
                   nix-relic.homeManagerModules.default
                   agenix.homeManagerModules.default
                   inputs.reaper-flake.homeModules.reaper
+                  inputs.sawari-vis.homeModules.default
                 ];
               };
             }

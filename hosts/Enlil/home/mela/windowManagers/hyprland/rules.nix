@@ -9,7 +9,7 @@
     })
 
     hl.window_rule({
-      match = { title = "^(relic-cava)$" },
+      match = { title = "^(relic-sawari)$" },
       workspace = "name:Start silent",
       float = true,
       size = { 888, 456 },
@@ -107,7 +107,7 @@
     })
     hl.window_rule({
       match = {
-        class = "^(cava)$",
+        class = "^(sawari)$",
       },
       opacity = "1.0 override 0.9 override",
     })
